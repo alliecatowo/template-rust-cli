@@ -1,5 +1,8 @@
 # template-rust-cli
 
+[![CI](https://github.com/alliecatowo/template-rust-cli/actions/workflows/ci.yml/badge.svg)](https://github.com/alliecatowo/template-rust-cli/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
+
 Rust CLI template with CI, releases and docs.
 
 ## Install
